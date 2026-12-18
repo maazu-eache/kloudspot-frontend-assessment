@@ -1,0 +1,30 @@
+{
+  "name": "assesment_kloudspot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "bootstrap": "^5.3.9",
+    "bootstrap-icons": "^1.13.2",
+    "chart.js": "^4.6.3",
+    "react": "^19.3.1",
+    "react-bootstrap": "^2.10.10",
+    "react-chartjs-2": "^6.0.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "socket.io-client": "^4.8.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^4.5.5"
+  }
+}
